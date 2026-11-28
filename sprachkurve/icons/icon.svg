@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c2028"/>
+      <stop offset="1" stop-color="#0d0f13"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff7a45"/>
+      <stop offset="1" stop-color="#ffb08a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- Sprechblase -->
+  <path d="M136 132h240a44 44 0 0 1 44 44v132a44 44 0 0 1-44 44H250l-70 56v-56h-44a44 44 0 0 1-44-44V176a44 44 0 0 1 44-44z" fill="none" stroke="#f4f5f7" stroke-opacity=".9" stroke-width="22" stroke-linejoin="round"/>
+  <!-- Vergessenskurve, die durch Wiederholung immer flacher wird -->
+  <path d="M150 210 C 175 290, 190 300, 214 300 L 214 214 C 245 268, 262 282, 290 282 L 290 222 C 320 255, 340 262, 368 262" fill="none" stroke="url(#ac)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="214" cy="214" r="13" fill="#ffb08a"/>
+  <circle cx="290" cy="222" r="13" fill="#ffb08a"/>
+</svg>
